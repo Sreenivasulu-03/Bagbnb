@@ -1,6 +1,6 @@
-# SummerSafe
+# Bagbnb
 
-SummerSafe is a website that facilitates luggage storage for students and enables locals to rent out their place for the best amount of money. It provides a convenient platform for students to securely store their luggage while traveling or moving, and for locals to earn extra income by offering their space for storage.
+Bagbnb is a web platform that facilitates luggage storage for travelers and allows locals to rent out their space for extra income. It provides a convenient and secure solution for storing luggage while traveling, and for locals to earn by offering their unused space.
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -13,19 +13,15 @@ SummerSafe is a website that facilitates luggage storage for students and enable
 
 ## Introduction
 
-SummerSafe aims to address the needs of students who require temporary luggage storage solutions and locals who have unused space and are interested in earning money by renting it out. Whether it's for short-term storage during travel or long-term storage during relocation, SummerSafe provides a reliable and secure platform for both students and locals.
+Bagbnb aims to solve the problem of temporary luggage storage by connecting travelers with locals who have available space. Travelers can store their bags safely for short or long durations, while locals can earn money by renting out their space, creating a win-win community-driven platform.
 
 ## Features
 
-- **Luggage Storage for Students:** Students can easily find nearby locations where they can securely store their luggage for short or long durations.
-
-- **Space Rental for Locals:** Locals can list their available space for luggage storage and set competitive prices to attract students.
-
-- **Rating and Reviews:** Users can leave ratings and reviews, helping to establish trust within the community.
+- **Luggage Storage for Travelers:** Find nearby secure locations to store luggage conveniently.  
+- **Space Rental for Locals:** List available space and set prices to earn extra income.  
+- **Rating and Reviews:** Users can leave ratings and reviews to build trust within the community.  
 
 ## Technologies Used
-
-SummerSafe is built using the following technologies:
 
 ### Frontend:
 - Handlebars (HBS) <img src="https://img.icons8.com/?size=48&id=0AnXNSSQ3wKp&format=png" style="vertical-align:middle">
@@ -39,37 +35,8 @@ SummerSafe is built using the following technologies:
 
 ## Installation
 
-To install SummerSafe locally, follow these steps:
-
 ### Prerequisites
 - Node.js installed
-
-1. Clone the repository: `git clone https://github.com/eshaalal/summersafe-LuggageBookingWebsite.git`
-2. Navigate to the project directory: Navigate to `src` folder and run `app.js`
-3. Install dependencies: Run `npm install` to install dependencies.
-   
-4. Set up MongoDB:
-   - Install MongoDB
-
-5. Configure environment variables:
-   - Create a `.env` file in the root directory
-
-## Usage
-
-To start the server, run the following command:
+- MongoDB installed
 
 
-Visit `http://localhost:3000` in your web browser to access the SummerSafe website.
-
-## Contributing
-
-Contributions are welcome! If you'd like to contribute to SummerSafe, please follow these guidelines:
-- Fork the repository
-- Create your feature branch (`git checkout -b feature/your-feature`)
-- Commit your changes (`git commit -am 'Add some feature'`)
-- Push to the branch (`git push origin feature/your-feature`)
-- Create a new pull request
-
-## Contact
-
-For any inquiries or support, please contact us at [summersafe9@gmail.com](mailto:summersafe9@gmail.com)
